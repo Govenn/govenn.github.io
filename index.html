@@ -947,7 +947,11 @@ html{scroll-padding-top:88px}
   setContactMode('discord');
 
   /* Odeslání objednávky přes zabezpečený Cloudflare Worker */
-  var ORDER_ENDPOINT='https://thumbnail-orders.lukegoat-42.workers.dev';
+var ORDER_ENDPOINT='https://thumbnail-orders.lukegoat-42.workers.dev';
+  
+  // TOTO SEM PŘIDEJ PRO KONTROLU:
+  console.log("Aktuální endpoint je:", ORDER_ENDPOINT);
+
   function showError(msg){errBox.textContent=msg;errBox.hidden=false}
   form.addEventListener('submit',function(e){
     e.preventDefault();
